@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chintala Dileep Kumar | AI/ML & Full Stack Developer</title>
+<meta name="description" content="Portfolio of Chintala Dileep Kumar, B.Sc. AI & ML student and full stack developer from Vijayawada.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F4F6FB;--surface:#FFFFFF;--ink:#101A38;--muted:#55607F;--line:#DCE1EE;
+  --accent:#2748E8;--accent-ink:#FFFFFF;--hot:#E8590C;--code-bg:#101A38;--code-ink:#DDE5FF;
+  color-scheme:light;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0C1226;--surface:#141C36;--ink:#EBEFFC;--muted:#98A3C7;--line:#243055;
+  --accent:#7C98FF;--accent-ink:#0C1226;--hot:#FF9B5E;--code-bg:#070B1A;--code-ink:#DDE5FF;color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0C1226;--surface:#141C36;--ink:#EBEFFC;--muted:#98A3C7;--line:#243055;
+  --accent:#7C98FF;--accent-ink:#0C1226;--hot:#FF9B5E;--code-bg:#070B1A;--code-ink:#DDE5FF;color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.65 "DM Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;line-height:1.12;margin:0;letter-spacing:-.02em}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.logo{font:700 1.05rem Sora,sans-serif;text-decoration:none}
+.links{display:flex;gap:22px;align-items:center;overflow-x:auto}
+.links a{text-decoration:none;color:var(--muted);font-weight:500;font-size:.95rem;white-space:nowrap}
+.links a:hover{color:var(--ink)}
+#theme{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;width:38px;height:38px;cursor:pointer;font-size:1rem;flex:none}
+.hero{padding:72px 0 56px;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(2.4rem,6vw,4.2rem);font-weight:800}
+.role{font:500 1.15rem Sora,sans-serif;color:var(--accent);margin:18px 0 14px;min-height:1.8em}
+.cursor{display:inline-block;width:2px;height:1.1em;background:var(--accent);margin-left:3px;vertical-align:-.15em;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.hero p{color:var(--muted);max-width:52ch;margin:0 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 22px;border-radius:10px;font-weight:700;text-decoration:none;border:1.5px solid var(--ink);transition:transform .15s}
+.btn.pri{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn:hover{transform:translateY(-2px)}
+.code{background:var(--code-bg);color:var(--code-ink);border-radius:16px;padding:20px 22px;font:400 .88rem/1.75 "JetBrains Mono",ui-monospace,monospace;overflow-x:auto;box-shadow:0 24px 50px -24px rgba(16,26,56,.55)}
+.code .dots{display:flex;gap:7px;margin-bottom:14px}
+.code .dots i{width:11px;height:11px;border-radius:50%;background:#3A4670}
+.code pre{margin:0;white-space:pre}
+.k{color:#8FA6FF}.s{color:#FFB37A}.c{color:#6F7CA8}
+section{padding:72px 0}
+h2{font-size:clamp(1.7rem,3.5vw,2.3rem);margin-bottom:32px}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:28px;display:flex;flex-direction:column;gap:14px}
+.card h3{font-size:1.35rem}
+.card p{margin:0;color:var(--muted)}
+.card ul{margin:0;padding-left:1.1rem;color:var(--muted)}
+.when{font:500 .82rem "JetBrains Mono",monospace;color:var(--hot)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.tags span{font-size:.82rem;font-weight:500;padding:4px 11px;border:1px solid var(--line);border-radius:999px;color:var(--muted)}
+.card .btn{align-self:flex-start;padding:9px 18px;font-size:.95rem}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:20px}
+.skills div{border-top:3px solid var(--accent);padding-top:12px}
+.skills h3{font-size:1rem;margin-bottom:8px}
+.skills p{margin:0;color:var(--muted)}
+.tl{border-left:2px solid var(--line);margin:0;padding:0 0 0 28px;list-style:none;display:grid;gap:30px}
+.tl li{position:relative}
+.tl li::before{content:"";position:absolute;left:-36px;top:7px;width:14px;height:14px;border-radius:50%;background:var(--accent);border:3px solid var(--bg)}
+.tl h3{font-size:1.15rem}.tl p{margin:4px 0 0;color:var(--muted)}
+.cols{display:grid;grid-template-columns:1.3fr 1fr;gap:56px}
+.contact{background:var(--ink);color:var(--bg);border-radius:24px;padding:48px;display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.contact h2{margin-bottom:12px}
+.contact p{margin:0 0 20px;opacity:.8}
+.contact a.row{display:block;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.2);text-decoration:none;font-weight:500;overflow-wrap:anywhere}
+form{display:grid;gap:12px}
+input,textarea{font:inherit;padding:12px 14px;border-radius:10px;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.08);color:inherit;width:100%}
+input::placeholder,textarea::placeholder{color:inherit;opacity:.6}
+.contact .btn{background:var(--bg);color:var(--ink);border-color:var(--bg);cursor:pointer;font:inherit;font-weight:700}
+footer{padding:36px 0;color:var(--muted);font-size:.92rem;text-align:center}
+@media (max-width:820px){
+  .hero,.projects,.cols,.contact{grid-template-columns:1fr}
+  .hero{padding-top:40px}.contact{padding:28px}.links a.hide{display:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cursor{animation:none}.btn{transition:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="logo" href="#top">Dileep Kumar</a>
+  <div class="links">
+    <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#journey">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a>
+    <button id="theme" aria-label="Toggle dark mode" title="Toggle dark mode">◐</button>
+  </div>
+</div></nav>
+
+<main id="top" class="wrap">
+  <header class="hero">
+    <div>
+      <h1>Chintala Dileep Kumar</h1>
+      <div class="role" aria-live="off"><span id="type"></span><span class="cursor" aria-hidden="true"></span></div>
+      <p>B.Sc. Artificial Intelligence & Machine Learning student in Vijayawada. I build web apps and AI-powered tools with Python and Next.js, and ship them live.</p>
+      <div class="btns">
+        <a class="btn pri" href="#projects">View projects</a>
+        <a class="btn" href="https://github.com/Dileep049" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="#contact">Contact me</a>
+      </div>
+    </div>
+    <div class="code" role="img" aria-label="Code card summarising Dileep’s profile">
+      <div class="dots"><i></i><i></i><i></i></div>
+<pre><span class="k">class</span> Dileep:
+    location  = <span class="s">"Vijayawada, AP"</span>
+    studying  = <span class="s">"B.Sc. AI &amp; ML"</span>
+    languages = [<span class="s">"English"</span>, <span class="s">"Telugu"</span>]
+    stack     = [<span class="s">"Python"</span>, <span class="s">"Next.js"</span>,
+                 <span class="s">"Supabase"</span>, <span class="s">"MongoDB"</span>]
+    internship = <span class="s">"180 hrs, Build With AI"</span>
+
+    <span class="k">def</span> open_to(self):
+        <span class="k">return</span> <span class="s">"internships & projects"</span></pre>
+    </div>
+  </header>
+
+  <section id="about">
+    <h2>About me</h2>
+    <div class="cols">
+      <div>
+        <p>I’m a B.Sc. Artificial Intelligence & Machine Learning student from Vijayawada, Andhra Pradesh. I enjoy turning ideas into working software, from machine learning models to full web applications.</p>
+        <p>I work mainly with Python and Next.js, and I like to deploy what I build so people can try it. Right now I’m looking for internships and projects where I can keep learning and contribute.</p>
+      </div>
+      <div class="skills" style="grid-template-columns:1fr 1fr">
+        <div><h3>Location</h3><p>Vijayawada, AP</p></div>
+        <div><h3>Studying</h3><p>B.Sc. AI & ML</p></div>
+        <div><h3>Languages</h3><p>English, Telugu</p></div>
+        <div><h3>Focus</h3><p>AI & full stack</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <article class="card">
+        <span class="when">2026 – present</span>
+        <h3>Smart College Management System</h3>
+        <p>A web-based College ERP for academic and administrative work, built to be comfortable on a phone as well as a desktop.</p>
+        <ul><li>Student data management</li><li>Academic records</li><li>Basic admin workflows</li></ul>
+        <div class="tags"><span>Next.js</span><span>Responsive UI</span><span>Vercel</span></div>
+        <a class="btn pri" href="https://college-erp-system-eta.vercel.app" target="_blank" rel="noopener">Open live demo</a>
+      </article>
+      <article class="card">
+        <span class="when">Machine learning</span>
+        <h3>Movie Recommendation System</h3>
+        <p>Suggests movies based on what a user already likes, using content-based filtering, with an interactive interface to try it.</p>
+        <ul><li>Content-based filtering</li><li>Interactive Streamlit UI</li></ul>
+        <div class="tags"><span>Python</span><span>Pandas</span><span>NumPy</span><span>Streamlit</span></div>
+        <a class="btn pri" href="https://movie-recommendation-system-6z8enlrcfr5uq7d5xfna5n.streamlit.app/" target="_blank" rel="noopener">Open live demo</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div><h3>Programming</h3><p>Python</p></div>
+      <div><h3>AI / ML</h3><p>Pandas, NumPy</p></div>
+      <div><h3>Web</h3><p>HTML, CSS, JavaScript, Next.js</p></div>
+      <div><h3>Databases</h3><p>Supabase, Firebase, MongoDB</p></div>
+      <div><h3>Tools</h3><p>GitHub, VS Code, Render, Vercel</p></div>
+    </div>
+  </section>
+
+  <section id="journey">
+    <div class="cols">
+      <div>
+        <h2>Experience</h2>
+        <ol class="tl">
+          <li>
+            <h3>Build With AI Intern</h3>
+            <p>Gnanalytica, Eindhoven, Netherlands · May – June 2026</p>
+            <p>Completed a 180-hour program on building AI solutions, then built and deployed the final project, an AI Leave Management System.</p>
+          </li>
+        </ol>
+        <h2 style="margin-top:48px">Certification</h2>
+        <ol class="tl"><li><h3>Build With AI Internship Certificate</h3><p>Gnanalytica</p></li></ol>
+      </div>
+      <div>
+        <h2 id="education">Education</h2>
+        <ol class="tl">
+          <li><h3>B.Sc. AI & ML</h3><p>Kakaraparthi Bhavanarayana College, Krishna University · Pursuing</p></li>
+          <li><h3>Intermediate (APOSS)</h3><p>Sri Sastra Junior College, Vijayawada · March 2024 · CGPA 6.1</p></li>
+          <li><h3>SSC</h3><p>Ajay (EM & TM) High School, Vijayawada · March 2020 · CGPA 9.1</p></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" style="padding-top:24px">
+    <div class="contact">
+      <div>
+        <h2>Let’s work together</h2>
+        <p>Have an internship, project or idea? Send a message and I’ll reply by email.</p>
+        <a class="row" href="mailto:chintaladileep968@gmail.com">chintaladileep968@gmail.com</a>
+        <a class="row" href="tel:+919381887173">+91 93818 87173</a>
+        <a class="row" href="https://github.com/Dileep049" target="_blank" rel="noopener">github.com/Dileep049</a>
+      </div>
+      <form id="f">
+        <input id="n" placeholder="Your name" aria-label="Your name" required>
+        <input id="e" type="email" placeholder="Your email" aria-label="Your email" required>
+        <textarea id="m" rows="4" placeholder="Your message" aria-label="Your message" required></textarea>
+        <button class="btn" type="submit">Send by email</button>
+      </form>
+    </div>
+  </section>
+</main>
+<footer>© <span id="y">2026</span> Chintala Dileep Kumar · Vijayawada, India</footer>
+
+<script>
+(function(){
+  var root=document.documentElement,key="portfolio-theme";
+  try{var t=localStorage.getItem(key);if(t)root.setAttribute("data-theme",t)}catch(e){}
+  document.getElementById("theme").addEventListener("click",function(){
+    var dark=root.getAttribute("data-theme")?root.getAttribute("data-theme")==="dark":matchMedia("(prefers-color-scheme:dark)").matches;
+    var next=dark?"light":"dark";root.setAttribute("data-theme",next);
+    try{localStorage.setItem(key,next)}catch(e){}
+  });
+  document.getElementById("y").textContent=new Date().getFullYear();
+  var words=["AI/ML student","Full stack developer","Python developer"],el=document.getElementById("type");
+  if(matchMedia("(prefers-reduced-motion:reduce)").matches){el.textContent=words.join(" · ");}
+  else{var w=0,c=0,del=false;(function tick(){
+    var s=words[w];el.textContent=s.slice(0,c);
+    if(!del&&c===s.length){del=true;return setTimeout(tick,1400)}
+    if(del&&c===0){del=false;w=(w+1)%words.length}
+    c+=del?-1:1;setTimeout(tick,del?35:70)})();}
+  document.getElementById("f").addEventListener("submit",function(ev){
+    ev.preventDefault();
+    var n=document.getElementById("n").value,e=document.getElementById("e").value,m=document.getElementById("m").value;
+    location.href="mailto:chintaladileep968@gmail.com?subject="+encodeURIComponent("Portfolio message from "+n)+"&body="+encodeURIComponent(m+"\n\nReply to: "+e);
+  });
+})();
+</script>
+</body>
+</html>
